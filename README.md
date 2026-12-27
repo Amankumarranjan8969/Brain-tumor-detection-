@@ -39,4 +39,3 @@ The application ships with a **FastAPI** inference server and a clean, medical-t
 
 **AMAN KUMAR RANJAN**
 - Email: amankumar89669@gmail.com
-- 
