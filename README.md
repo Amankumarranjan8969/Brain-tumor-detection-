@@ -39,3 +39,9 @@ The application ships with a **FastAPI** inference server and a clean, medical-t
 
 **AMAN KUMAR RANJAN**
 - Email: amankumar89669@gmail.com
+
+## Research scope and reproducibility
+
+The MRI dashboard and QNeuroNet experiments are educational research prototypes. Attention maps and Grad-CAM visualizations can support exploration, but do not establish a clinical explanation. The QNeuroNet report documents image-level splits and limitations.
+
+See [QNeuroNet](QNeuroNet/README.md) for the audit and notebook setup. Clinical use requires independent validation.
